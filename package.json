@@ -1,0 +1,15 @@
+{
+  "name": "service-mesh-tls-session-resumption-validator",
+  "version": "1.0.0",
+  "description": "离线验证 TLS 会话恢复（session ID / ticket）在证书轮换、后端迁移、连接池切换下的复用判定，不建立真实 TLS 连接",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/index.js",
+    "demo:json": "node src/index.js --json"
+  },
+  "license": "MIT"
+}
